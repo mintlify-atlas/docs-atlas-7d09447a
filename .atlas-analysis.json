@@ -1,0 +1,119 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "NOALBS",
+  "projectDescription": "Automatic OBS scene switching based on streaming bitrate for seamless broadcast failover",
+  "theme": "aspen",
+  "primaryColor": "#9146FF",
+  "lightColor": "#A970FF",
+  "darkColor": "#772CE8",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/overview",
+              "configuration/obs-setup",
+              "configuration/stream-servers",
+              "configuration/chat-integration",
+              "configuration/optional-settings"
+            ]
+          },
+          {
+            "group": "Stream Servers",
+            "pages": [
+              "stream-servers/nginx",
+              "stream-servers/srt-live-server",
+              "stream-servers/nimble",
+              "stream-servers/belabox",
+              "stream-servers/mediamtx",
+              "stream-servers/rist",
+              "stream-servers/xiu",
+              "stream-servers/irlhosting",
+              "stream-servers/openirl",
+              "stream-servers/node-media-server"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/scene-switching",
+              "features/chat-commands",
+              "features/multi-server",
+              "features/languages"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/obs-media-source",
+              "guides/nginx-publishing",
+              "guides/srt-publishing",
+              "guides/multi-user",
+              "guides/logging",
+              "guides/building-from-source"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "troubleshooting",
+              "faq",
+              "community"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Configuration",
+            "pages": [
+              "api/config-schema",
+              "api/environment-variables"
+            ]
+          },
+          {
+            "group": "Chat Commands",
+            "pages": [
+              "api/admin-commands",
+              "api/mod-commands",
+              "api/public-commands"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Automatic OBS scene switching based on bitrate monitoring",
+    "Support for multiple streaming protocols (RTMP, SRT, SRTLA, RIST)",
+    "Integration with 10+ stream server types (NGINX, SLS, Nimble, BELABOX, etc.)",
+    "Chat command system for Twitch and Kick platforms",
+    "Multi-language support (14 languages)",
+    "OBS WebSocket v5 integration",
+    "Multi-user configuration support",
+    "Customizable bitrate thresholds and retry attempts"
+  ],
+  "publicApiSurface": [
+    "config.json configuration file",
+    ".env environment variables (TWITCH_BOT_USERNAME, TWITCH_BOT_OAUTH, CONFIG_DIR, LOG_DIR)",
+    "Chat commands: !start, !stop, !switch, !bitrate, !fix, !trigger, !noalbs",
+    "Stream server integrations: Nginx, SrtLiveServer, Nimble, Belabox, Mediamtx, Rist, Xiu, IrlHosting, OpenIRL, NodeMediaServer",
+    "OBS WebSocket connection configuration",
+    "Scene collection and profile switching",
+    "Bitrate triggers: low, rtt, offline, rtt_offline",
+    "Optional scenes: starting, ending, privacy, refresh"
+  ]
+}
